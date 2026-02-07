@@ -1,0 +1,13 @@
+body{
+    background-color: aqua;
+}
+a{
+    display: inline-block;
+    padding: 18px 20px;
+    background-color: blue;
+    color: brown;
+    text-decoration: nome;
+    border-radius: 5px;
+    margin-top: 15px;
+
+}
